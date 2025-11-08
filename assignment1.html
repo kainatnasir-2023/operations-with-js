@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Combined Task</title>
+</head>
+<body>
+  <h2>Mini Calculator & Report Generators</h2>
+
+  <script>
+    // Step 1: User se numbers aur operation lo
+    let num1 = Number(prompt("Enter first number:"));
+    let num2 = Number(prompt("Enter second number:"));
+    let operator = prompt("Enter operation (+, -, *, /):");
+
+    let result;
+
+    switch(operator) {
+      case '+':
+        result = num1 + num2;
+        break;
+      case '-':
+        result = num1 - num2;
+        break;
+      case '*':
+        result = num1 * num2;
+        break;
+      case '/':
+        result = num2 !== 0 ? (num1 / num2).toFixed(2) : "Cannot divide by 0";
+        break;
+      default:
+        result = "Invalid operator System will work on (+ , - , * , /)!";
+    }
+
+    document.write("Result: " + result + "<br>");
+
+     if (result >= 80) {
+        document.write("Grade: A ");
+      } else if (result >= 60) {
+        document.write("Grade: B ");
+      } else if (result >= 40) {
+        document.write("Grade: C ");
+      } else {
+        document.write("Grade: Fail ");
+      }
+  </script>
+</body>
+</html>

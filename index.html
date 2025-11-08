@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arithmetic Operators</title>
+</head>
+<body>
+  <h2>Arithmetic Operators Example</h2>
+  <p id="output"></p>
+
+  <script>
+    let a = 10;
+    let b = 3;
+
+    let result = "";
+    result += "Addition: " + (a + b) + "<br>";
+    result += "Subtraction: " + (a - b) + "<br>";  // result = "Addition: 13<br>Subtraction: 7<br>"
+    result += "Multiplication: " + (a * b) + "<br>";
+    result += "Division: " + (a / b).toFixed(2) + "<br>";
+    result += "Modulus: " + (a % b) + "<br>";
+
+    document.getElementById("output").innerHTML = result;
+
+  </script>
+</body>
+</html>
